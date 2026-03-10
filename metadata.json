@@ -1,0 +1,5 @@
+{
+  "name": "AI-Based Crop Recommendation System",
+  "description": "A smart farming application that helps farmers choose the best crop based on soil and environmental conditions using AI.",
+  "requestFramePermissions": []
+}
